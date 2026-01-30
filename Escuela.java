@@ -9,17 +9,24 @@ public class Escuela {
         final int EDAD_MINIMA = 1;
 
         while (seguir == 's' && seguir == 'S' ) {
-            System.out.print("H/M");
+            System.out.print(" ingresa el sexo H/M");
             char sexo = sc.next().toUpperCase().charAt(0);
 
             System.out.print("Ingrese la edad:");
             int edad = sc.nextInt();
 
             if (edad < EDAD_MINIMA){
-                System.out.print("");
+                System.out.print("Edad invalida");
 
+            } else {
+
+                if (edad <= 15){
+                    System.out.print("Eres un niño");
+                } else if (edad <= 25){
+                    System.out.print("Eres Adolecente ");
+                } else if (edad <= )
             }
-            
+
         }
 
         
