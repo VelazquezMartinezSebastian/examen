@@ -9,7 +9,12 @@ public class Escuela {
         int totalMujeres = 0;
         char seguir = 's';
 
-        
+        while (seguir == 's' && seguir == 'S' ) {
+            System.out.print("H/M");
+            char sexo = sc.next().toUpperCase().charAt(0);
+            
+        }
+
         
 
 
