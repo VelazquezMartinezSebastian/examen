@@ -40,13 +40,24 @@ public class Escuela {
                 case 'M':
                     Mujeres++;
                     Personas++;
-            
                 default:
+                    System.out.print("dato invalido");
                     break;
             }
 
+            System.out.print("Deseas continuar? s/n");
+            seguir = sc.next().charAt(0);
+
         }
-        
+
+        System.out.print("Reporte:");
+        System.out.print("total personas:" + Personas);
+        System.out.print("total mujeres" + Mujeres);
+        System.out.print("total hombres" + Hombres);
+        System.out.print("----------------------------");
+
+
+    
 
         
 
