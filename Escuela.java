@@ -32,8 +32,21 @@ public class Escuela {
                     System.out.print("Eres Adulto Mayor");
                 }
             }
+            switch (sexo) {
+                case 'H':
+                    Hombres ++;
+                    Personas++;
+                    break;
+                case 'M':
+                    Mujeres++;
+                    Personas++;
+            
+                default:
+                    break;
+            }
 
         }
+        
 
         
 
