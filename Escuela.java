@@ -4,14 +4,21 @@ public class Escuela {
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        int totalPersonas = 0;
-        int totalHombres = 0;
-        int totalMujeres = 0;
+        int Personas = 0 , Hombres = 0, Mujeres = 0;
         char seguir = 's';
+        final int EDAD_MINIMA = 1;
 
         while (seguir == 's' && seguir == 'S' ) {
             System.out.print("H/M");
             char sexo = sc.next().toUpperCase().charAt(0);
+
+            System.out.print("Ingrese la edad:");
+            int edad = sc.nextInt();
+
+            if (edad < EDAD_MINIMA){
+                System.out.print("");
+
+            }
             
         }
 
