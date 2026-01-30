@@ -22,9 +22,15 @@ public class Escuela {
 
                 if (edad <= 15){
                     System.out.print("Eres un niño");
-                } else if (edad <= 25){
+                } else if (edad <= 21){
                     System.out.print("Eres Adolecente ");
-                } else if (edad <= )
+                } else if (edad <= 30) {
+                    System.out.print("Eres un Adulto Joven");
+                } else if (edad <=60){
+                    System.out.print("Eres un Adulto ");
+                } else {
+                    System.out.print("Eres Adulto Mayor");
+                }
             }
 
         }
